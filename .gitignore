@@ -1,0 +1,6 @@
+/outputs/
+/data/
+*.lineage.json
+SQL_Atlas*.html
+__pycache__/
+.DS_Store
